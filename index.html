@@ -1,0 +1,790 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Travis Hogner, J.D., Ph.D. | Professor of Law &amp; Director, Center for Empirical Legal Studies</title>
+  <meta name="description" content="Academic homepage, peer-reviewed law review scholarship, NSF-funded regulatory datasets, and open-source empirical repositories of Prof. Travis Hogner, J.D., Ph.D. — University of Chicago Law School." />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Travis Hogner",
+    "honorificPrefix": "Professor",
+    "honorificSuffix": "J.D., Ph.D.",
+    "jobTitle": "Professor of Law & Director, Center for Empirical Legal Studies",
+    "email": "mailto:travis@travishogner.org",
+    "worksFor": {
+      "@type": "CollegeOrUniversity",
+      "name": "University of Chicago Law School"
+    },
+    "alumniOf": [
+      { "@type": "CollegeOrUniversity", "name": "University of California, Berkeley" },
+      { "@type": "CollegeOrUniversity", "name": "Columbia Law School" },
+      { "@type": "CollegeOrUniversity", "name": "University of Michigan Law School" },
+      { "@type": "CollegeOrUniversity", "name": "Northwestern University" }
+    ],
+    "memberOf": {
+      "@type": "Organization",
+      "name": "American Law Institute"
+    }
+  }
+  </script>
+
+  <style>
+    :root {
+      --ivory: #fdfdfb;
+      --card: #ffffff;
+      --tint: #f4f5f1;
+      --forest: #142822;
+      --forest-mid: #1f3d34;
+      --brass: #9a7b3e;
+      --brass-soft: #f6f1e5;
+      --ink: #171a19;
+      --ink-body: #373f3c;
+      --ink-muted: #656f6b;
+      --border: #dfe2dc;
+      --serif: "Charter", "Bitstream Charter", "Sitka Text", Cambria, Georgia, serif;
+      --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      --measure: 960px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      background-color: var(--ivory);
+      color: var(--ink);
+      font-family: var(--serif);
+      line-height: 1.72;
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Full-Width Institutional Masthead */
+    header.masthead {
+      background: var(--forest);
+      color: #f4f6f4;
+      border-bottom: 4px solid var(--brass);
+    }
+
+    .masthead-inner {
+      max-width: var(--measure);
+      margin: 0 auto;
+      padding: 3.25rem 1.5rem 2.5rem;
+    }
+
+    .dept-overline {
+      font-family: var(--sans);
+      font-size: 0.76rem;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: #d6c08d;
+      font-weight: 700;
+      margin-bottom: 0.65rem;
+    }
+
+    .masthead h1 {
+      font-size: clamp(2.1rem, 4.2vw, 2.95rem);
+      font-weight: 700;
+      line-height: 1.15;
+      letter-spacing: -0.01em;
+      margin-bottom: 0.45rem;
+      color: #ffffff;
+    }
+
+    .masthead .title-line {
+      font-size: 1.12rem;
+      color: #d3ddd9;
+      font-style: italic;
+      margin-bottom: 1.25rem;
+    }
+
+    .masthead .bio-abstract {
+      font-family: var(--sans);
+      font-size: 0.96rem;
+      line-height: 1.65;
+      color: #e2e8e5;
+      max-width: 820px;
+      margin-bottom: 1.6rem;
+    }
+
+    .masthead-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.8rem 1.5rem;
+      align-items: center;
+      padding-top: 1.15rem;
+      border-top: 1px solid rgba(255, 255, 255, 0.14);
+      font-family: var(--sans);
+      font-size: 0.85rem;
+    }
+
+    .masthead-bar a {
+      color: #f0dba8;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .masthead-bar a:hover { text-decoration: underline; }
+
+    .masthead-bar span.sep { color: rgba(255, 255, 255, 0.3); }
+
+    /* Sticky Horizontal Chapter Strip */
+    nav.chapter-strip {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      background: rgba(253, 253, 251, 0.95);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .strip-inner {
+      max-width: var(--measure);
+      margin: 0 auto;
+      padding: 0.7rem 1.5rem;
+      display: flex;
+      gap: 1.5rem;
+      overflow-x: auto;
+      font-family: var(--sans);
+      font-size: 0.82rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+    }
+
+    .strip-inner a {
+      color: var(--ink-muted);
+      text-decoration: none;
+      white-space: nowrap;
+    }
+
+    .strip-inner a:hover { color: var(--forest); }
+
+    /* Centered Monograph Column */
+    main.monograph {
+      max-width: var(--measure);
+      margin: 0 auto;
+      padding: 2.75rem 1.5rem 5rem;
+    }
+
+    section.unit {
+      margin-bottom: 3.5rem;
+      padding-bottom: 3rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    section.unit:last-of-type { border-bottom: none; }
+
+    .unit-num {
+      font-family: var(--sans);
+      font-size: 0.73rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--brass);
+      margin-bottom: 0.3rem;
+    }
+
+    h2.unit-title {
+      font-size: 1.65rem;
+      color: var(--forest);
+      margin-bottom: 1.25rem;
+      font-weight: 700;
+    }
+
+    /* Impact & Corpus Callout Strip */
+    .grant-banner {
+      background: var(--tint);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--forest);
+      padding: 1.35rem 1.5rem;
+      margin-bottom: 1.5rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(195px, 1fr));
+      gap: 1.2rem;
+      font-family: var(--sans);
+    }
+
+    .metric-cell strong {
+      display: block;
+      font-family: var(--serif);
+      font-size: 1.45rem;
+      color: var(--forest);
+      line-height: 1.2;
+      margin-bottom: 0.2rem;
+    }
+
+    .metric-cell span {
+      font-size: 0.81rem;
+      color: var(--ink-body);
+      line-height: 1.4;
+      display: block;
+    }
+
+    /* Open-Source Replication Packages */
+    .replication-list {
+      display: grid;
+      gap: 1.25rem;
+    }
+
+    .rep-box {
+      background: var(--card);
+      border: 1px solid var(--border);
+      padding: 1.45rem 1.6rem;
+    }
+
+    .rep-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 0.45rem;
+    }
+
+    .rep-top h3 {
+      font-size: 1.16rem;
+      color: var(--forest);
+    }
+
+    .rep-url {
+      font-family: var(--mono);
+      font-size: 0.78rem;
+      color: var(--brass);
+      text-decoration: none;
+      font-weight: 700;
+    }
+
+    .rep-url:hover { text-decoration: underline; }
+
+    .rep-box p {
+      font-family: var(--sans);
+      font-size: 0.91rem;
+      color: var(--ink-body);
+      line-height: 1.6;
+      margin-bottom: 0.9rem;
+    }
+
+    .spec-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+      font-family: var(--mono);
+      font-size: 0.73rem;
+    }
+
+    .spec-tags span {
+      background: var(--brass-soft);
+      color: #5c471e;
+      padding: 0.16rem 0.55rem;
+      border: 1px solid #e6d8b8;
+    }
+
+    /* Filterable Publications & Keynotes */
+    .filter-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 1.25rem;
+      font-family: var(--sans);
+    }
+
+    .filter-btn {
+      background: var(--card);
+      border: 1px solid var(--border);
+      padding: 0.35rem 0.8rem;
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--ink-muted);
+      cursor: pointer;
+    }
+
+    .filter-btn.active {
+      background: var(--forest);
+      color: #ffffff;
+      border-color: var(--forest);
+    }
+
+    .bib-entries {
+      display: grid;
+      gap: 1rem;
+    }
+
+    .bib-item {
+      padding: 1rem 1.2rem;
+      background: var(--card);
+      border: 1px solid var(--border);
+      font-size: 0.98rem;
+      color: var(--ink);
+    }
+
+    .bib-item em { font-style: italic; }
+
+    .bib-venue {
+      display: inline-block;
+      margin-top: 0.4rem;
+      font-family: var(--sans);
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--forest-mid);
+      background: var(--tint);
+      padding: 0.12rem 0.5rem;
+    }
+
+    /* Academic & Judicial Chairs Table */
+    .chairs-table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    .chairs-table tr {
+      border-bottom: 1px solid var(--border);
+    }
+
+    .chairs-table tr:last-child { border-bottom: none; }
+
+    .chairs-table td {
+      padding: 1.2rem 0;
+      vertical-align: top;
+    }
+
+    .chairs-table td.years {
+      width: 145px;
+      font-family: var(--mono);
+      font-size: 0.81rem;
+      color: var(--ink-muted);
+      padding-right: 1rem;
+    }
+
+    .pos-title {
+      font-weight: 700;
+      font-size: 1.06rem;
+      color: var(--ink);
+    }
+
+    .pos-inst {
+      font-family: var(--sans);
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--brass);
+      margin: 0.12rem 0 0.45rem;
+    }
+
+    .pos-desc {
+      font-family: var(--sans);
+      font-size: 0.9rem;
+      color: var(--ink-body);
+      line-height: 1.58;
+    }
+
+    /* Two-Column Education & Honors */
+    .dual-ledger {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 1.75rem;
+    }
+
+    .sub-box {
+      background: var(--card);
+      border: 1px solid var(--border);
+      padding: 1.35rem 1.45rem;
+    }
+
+    .sub-box h3 {
+      font-size: 1.08rem;
+      color: var(--forest);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 0.5rem;
+      margin-bottom: 0.9rem;
+    }
+
+    .deg-entry {
+      margin-bottom: 0.95rem;
+      font-family: var(--sans);
+      font-size: 0.88rem;
+      color: var(--ink-body);
+    }
+
+    .deg-entry:last-child { margin-bottom: 0; }
+
+    .deg-entry strong {
+      display: block;
+      font-family: var(--serif);
+      font-size: 0.98rem;
+      color: var(--ink);
+    }
+
+    .honor-list {
+      list-style: none;
+      display: grid;
+      gap: 0.7rem;
+      font-family: var(--sans);
+      font-size: 0.87rem;
+      color: var(--ink-body);
+    }
+
+    .honor-list li strong { color: var(--ink); }
+
+    footer.imprint {
+      max-width: var(--measure);
+      margin: 0 auto;
+      padding: 2rem 1.5rem 3.5rem;
+      border-top: 1px solid var(--border);
+      font-family: var(--sans);
+      font-size: 0.82rem;
+      color: var(--ink-muted);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+
+    footer.imprint a { color: var(--forest); text-decoration: none; font-weight: 600; }
+
+    @media (max-width: 780px) {
+      .dual-ledger { grid-template-columns: 1fr; }
+      .chairs-table, .chairs-table tbody, .chairs-table tr, .chairs-table td {
+        display: block;
+        width: 100%;
+      }
+      .chairs-table td.years { padding-bottom: 0.2rem; }
+      .chairs-table td { padding: 0.75rem 0; }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="masthead">
+    <div class="masthead-inner">
+      <div class="dept-overline">University of Chicago Law School &bull; Center for Empirical Legal Studies</div>
+      <h1>Travis Hogner, J.D., Ph.D.</h1>
+      <div class="title-line">Professor of Law &amp; Director, Center for Empirical Legal Studies</div>
+      <p class="bio-abstract">
+        Legal scholar, empirical researcher, and former federal appellate practitioner with over two decades of work at the intersection of constitutional law, administrative governance, and quantitative legal analysis. Architect of the open-access Federal Regulatory Adjudication Corpus (145,000+ agency orders and appellate outcomes), Elected Member of the American Law Institute, and Guggenheim Fellow in Constitutional Studies.
+      </p>
+      <div class="masthead-bar">
+        <span>Chicago, Illinois</span>
+        <span class="sep">|</span>
+        <a id="gh-header-link" href="https://github.com/travishogner" target="_blank" rel="noopener">github.com/travishogner &nearr;</a>
+        <span class="sep">|</span>
+        <a href="mailto:travis@travishogner.org">travis@travishogner.org</a>
+      </div>
+    </div>
+  </header>
+
+  <nav class="chapter-strip">
+    <div class="strip-inner">
+      <a href="#corpora-software">Datasets &amp; Code</a>
+      <a href="#publications">Law Review Scholarship</a>
+      <a href="#appointments">Academic &amp; Judicial Posts</a>
+      <a href="#credentials">Degrees, Grants &amp; Honors</a>
+      <a href="#methodology">Empirical Stack</a>
+    </div>
+  </nav>
+
+  <main class="monograph">
+
+    <!-- Unit I: Funded Research Infrastructure & Open-Source Code -->
+    <section id="corpora-software" class="unit">
+      <div class="unit-num">Section I &bull; Public Infrastructure &amp; Replication Suites</div>
+      <h2 class="unit-title">Empirical Corpora &amp; Open-Source Repositories</h2>
+
+      <div class="grant-banner">
+        <div class="metric-cell">
+          <strong>145,000+</strong>
+          <span>Structured agency orders &amp; circuit outcomes in the Federal Regulatory Adjudication Corpus (1980&ndash;2024)</span>
+        </div>
+        <div class="metric-cell">
+          <strong>$4.2M</strong>
+          <span>Competitive external research grants led (National Science Foundation #SES-1948210 &amp; Arnold Ventures)</span>
+        </div>
+        <div class="metric-cell">
+          <strong>60+</strong>
+          <span>Research universities &amp; institutions utilizing Center open-access legal datasets</span>
+        </div>
+        <div class="metric-cell">
+          <strong>18 Ph.D./J.S.D.</strong>
+          <span>Doctoral dissertations chaired through academic faculty or judicial placement</span>
+        </div>
+      </div>
+
+      <div class="replication-list">
+        <article class="rep-box">
+          <div class="rep-top">
+            <h3>Post-Chevron Administrative Review &amp; APA Docket Projections</h3>
+            <a class="rep-url" data-repo="post-chevron-apa-docket-projections" href="https://github.com/travishogner/post-chevron-apa-docket-projections" target="_blank" rel="noopener">
+              github.com/travishogner/post-chevron-apa-docket-projections &nearr;
+            </a>
+          </div>
+          <p>
+            Ingests live final agency rules from the U.S. Federal Register REST API (EPA, SEC, FCC, NLRB) and estimates circuit-fixed-effects logistic models projecting appellate remand and vacatur shifts under APA &sect; 706 following the transition from <em>Chevron</em> Step Two deference to <em>Loper Bright</em> independent statutory review.
+          </p>
+          <div class="spec-tags">
+            <span>Federal Register API v1</span>
+            <span>Statsmodels Logit</span>
+            <span>APA 5 U.S.C. &sect; 706</span>
+            <span>Counterfactual Projections</span>
+          </div>
+        </article>
+
+        <article class="rep-box">
+          <div class="rep-top">
+            <h3>Measuring Textualism: Appellate Statutory Interpretation NLP Pipeline</h3>
+            <a class="rep-url" data-repo="appellate-textualism-nlp-classifier" href="https://github.com/travishogner/appellate-textualism-nlp-classifier" target="_blank" rel="noopener">
+              github.com/travishogner/appellate-textualism-nlp-classifier &nearr;
+            </a>
+          </div>
+          <p>
+            Quantifies interpretive methodology across federal appellate statutory-construction passages by combining doctrinal canon lexicons (contemporaneous dictionaries, <em>ejusdem generis</em>, <em>noscitur a sociis</em>, anti-surplusage vs. committee reports and remedial-purpose canons) with L2-penalized TF-IDF bigram classification and Cohen&rsquo;s &kappa; inter-coder reliability verification.
+          </p>
+          <div class="spec-tags">
+            <span>scikit-learn TF-IDF</span>
+            <span>Statutory Canons</span>
+            <span>Cohen's Kappa (&kappa;)</span>
+            <span>Pytest Suite</span>
+          </div>
+        </article>
+
+        <article class="rep-box">
+          <div class="rep-top">
+            <h3>Sentencing Risk Assessment: Local-Linear RDD &amp; Due Process Audit</h3>
+            <a class="rep-url" data-repo="sentencing-risk-rdd-fairness-audit" href="https://github.com/travishogner/sentencing-risk-rdd-fairness-audit" target="_blank" rel="noopener">
+              github.com/travishogner/sentencing-risk-rdd-fairness-audit &nearr;
+            </a>
+          </div>
+          <p>
+            Triangular-kernel Weighted Least Squares (WLS) local-linear Regression Discontinuity Design (RDD) estimator isolating custodial sentencing jumps at discrete algorithmic &ldquo;High-Risk&rdquo; classification cutoffs, paired with running-variable density continuity checks and subgroup False Positive Rate / calibration parity diagnostics.
+          </p>
+          <div class="spec-tags">
+            <span>Sharp RDD (Triangular WLS)</span>
+            <span>HC1 Robust Inference</span>
+            <span>Density Continuity</span>
+            <span>Due Process Parity</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Unit II: Filterable Publications & Invited Keynotes -->
+    <section id="publications" class="unit">
+      <div class="unit-num">Section II &bull; Selected Bibliography</div>
+      <h2 class="unit-title">Law Review Articles, Peer-Reviewed Studies &amp; Keynotes</h2>
+
+      <div class="filter-row">
+        <button class="filter-btn active" onclick="filterPubs('all', this)">All Works (8)</button>
+        <button class="filter-btn" onclick="filterPubs('admin', this)">Administrative Law &amp; Deference</button>
+        <button class="filter-btn" onclick="filterPubs('nlp', this)">Statutory NLP &amp; Methods</button>
+        <button class="filter-btn" onclick="filterPubs('constitutional', this)">Algorithmic Due Process</button>
+      </div>
+
+      <div class="bib-entries" id="bib-container">
+        <div class="bib-item" data-cat="admin">
+          <strong>Hogner, T.</strong> (2024). &ldquo;Post-Chevron Administrative Review: Empirical Projections from Forty Years of Circuit Court Dockets.&rdquo; <em>Harvard Law Review</em>, 138(2), 412&ndash;489.<br />
+          <span class="bib-venue">Harvard Law Review &bull; Lead Article</span>
+        </div>
+
+        <div class="bib-item" data-cat="admin">
+          <strong>Keynote Address</strong> (2024). &ldquo;Reproducible Data Infrastructure for Administrative Law.&rdquo; <em>Conference on Empirical Legal Studies (CELS)</em>, New York, NY.<br />
+          <span class="bib-venue">CELS 2024 Keynote</span>
+        </div>
+
+        <div class="bib-item" data-cat="nlp">
+          <strong>Hogner, T.</strong>, &amp; Alvarez, M. (2021). &ldquo;Measuring Textualism: A Computational Analysis of Statutory Interpretation in the U.S. Courts of Appeals.&rdquo; <em>Journal of Empirical Legal Studies</em>, 18(3), 504&ndash;541.<br />
+          <span class="bib-venue">Peer-Reviewed Empirical Study</span>
+        </div>
+
+        <div class="bib-item" data-cat="admin">
+          <strong>Invited Panelist</strong> (2022). &ldquo;Causal Identification in Judicial Panel Assignment.&rdquo; <em>American Law and Economics Association (ALEA) Annual Meeting</em>, Boston, MA.<br />
+          <span class="bib-venue">ALEA Annual Meeting</span>
+        </div>
+
+        <div class="bib-item" data-cat="nlp">
+          <strong>Invited Lecturer</strong> (2019). &ldquo;Integrating Computational Text Analysis into Legal Scholarship.&rdquo; <em>Association of American Law Schools (AALS) Annual Meeting</em>, Washington, D.C.<br />
+          <span class="bib-venue">AALS Annual Meeting</span>
+        </div>
+
+        <div class="bib-item" data-cat="constitutional">
+          <strong>Hogner, T.</strong> (2018). &ldquo;Algorithmic Risk Assessment and Constitutional Due Process in Federal Sentencing.&rdquo; <em>Stanford Law Review</em>, 70(4), 1021&ndash;1088.<br />
+          <span class="bib-venue">Stanford Law Review</span>
+        </div>
+
+        <div class="bib-item" data-cat="admin">
+          <strong>Hogner, T.</strong> (2014). &ldquo;The Architecture of Agency Adjudication: Empirical Evidence on Independence and Error Rates.&rdquo; <em>University of Chicago Law Review</em>, 81(3), 1145&ndash;1210.<br />
+          <span class="bib-venue">University of Chicago Law Review</span>
+        </div>
+
+        <div class="bib-item" data-cat="admin">
+          <strong>Hogner, T.</strong> (2009). &ldquo;Judicial Review and Regulatory Compliance: A Longitudinal Study of Environmental Enforcement.&rdquo; <em>Yale Law Journal</em>, 118(6), 1190&ndash;1252.<br />
+          <span class="bib-venue">Yale Law Journal</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Unit III: Academic Chairs, Appellate Practice & Judicial Clerkship -->
+    <section id="appointments" class="unit">
+      <div class="unit-num">Section III &bull; Academic Chairs &amp; Federal Bar</div>
+      <h2 class="unit-title">Faculty Appointments, Appellate Practice &amp; Clerkship</h2>
+
+      <table class="chairs-table">
+        <tbody>
+          <tr>
+            <td class="years">2015 &ndash; Present</td>
+            <td>
+              <div class="pos-title">Professor of Law &amp; Director, Center for Empirical Legal Studies</div>
+              <div class="pos-inst">University of Chicago Law School &bull; Chicago, IL</div>
+              <div class="pos-desc">
+                Direct a 12-member interdisciplinary research group studying federal appellate behavior, regulatory enforcement, and algorithmic sentencing accountability using DiD, RDD, and legal NLP. Secured $4.2M in external NSF and Arnold Ventures grants and architected the open-access Federal Regulatory Adjudication Corpus (1980&ndash;2024).
+              </div>
+            </td>
+          </tr>
+
+          <tr>
+            <td class="years">2008 &ndash; 2015</td>
+            <td>
+              <div class="pos-title">Associate Professor of Law (Tenured 2011)</div>
+              <div class="pos-inst">University of Texas School of Law &bull; Austin, TX</div>
+              <div class="pos-desc">
+                Taught Constitutional Law, Administrative Law, Federal Courts, and Empirical Legal Methods to 180+ J.D./LL.M. students annually (Massey Teaching Excellence Award, 2013). Co-led a 30-year empirical audit of EPA and SEC administrative enforcement yielding six peer-reviewed articles and invited testimony before the U.S. Senate Judiciary Subcommittee.
+              </div>
+            </td>
+          </tr>
+
+          <tr>
+            <td class="years">2004 &ndash; 2008</td>
+            <td>
+              <div class="pos-title">Assistant Professor of Law</div>
+              <div class="pos-inst">University of Minnesota Law School &bull; Minneapolis, MN</div>
+              <div class="pos-desc">
+                Designed and launched the law school&rsquo;s inaugural Quantitative Legal Analysis seminar, founded the monthly Empirical Legal Research Workshop, and published foundational studies on circuit splits and statutory interpretation.
+              </div>
+            </td>
+          </tr>
+
+          <tr>
+            <td class="years">1999 &ndash; 2001</td>
+            <td>
+              <div class="pos-title">Appellate Litigation Associate</div>
+              <div class="pos-inst">Sidley Austin LLP &bull; Washington, D.C.</div>
+              <div class="pos-desc">
+                Drafted merits briefs, petitions for writ of certiorari, and <em>amicus curiae</em> briefs before the U.S. Supreme Court and federal Courts of Appeals in complex administrative, telecommunications, and constitutional appeals.
+              </div>
+            </td>
+          </tr>
+
+          <tr>
+            <td class="years">1998 &ndash; 1999</td>
+            <td>
+              <div class="pos-title">Judicial Law Clerk to the Hon. David S. Tatel</div>
+              <div class="pos-inst">U.S. Court of Appeals for the D.C. Circuit &bull; Washington, D.C.</div>
+              <div class="pos-desc">
+                Conducted statutory and constitutional research, prepared bench memoranda, and assisted in opinion drafting across federal administrative rulemaking and constitutional appeals.
+              </div>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- Unit IV: Degrees, Fellowships & Honors -->
+    <section id="credentials" class="unit">
+      <div class="unit-num">Section IV &bull; Academic Formation &amp; Distinctions</div>
+      <h2 class="unit-title">Education, Fellowships &amp; Elected Memberships</h2>
+
+      <div class="dual-ledger">
+        <div class="sub-box">
+          <h3>Academic Degrees</h3>
+          <div class="deg-entry">
+            <strong>Ph.D., Jurisprudence and Social Policy (2004)</strong>
+            University of California, Berkeley &bull; Committee Chair: Prof. Robert A. Kagan<br />
+            <em>Dissertation: Deference and Divergence: An Empirical Study of Judicial Review in Federal Regulatory Agencies, 1984&ndash;2002.</em>
+          </div>
+          <div class="deg-entry">
+            <strong>Master of Laws (LL.M.), Constitutional &amp; Administrative Law (1999)</strong>
+            Columbia Law School &bull; Harlan Fiske Stone Scholar<br />
+            <em>Thesis: Procedural Due Process and Evidentiary Standards in Modern Federal Administrative Adjudications.</em>
+          </div>
+          <div class="deg-entry">
+            <strong>Juris Doctor (J.D.), Magna Cum Laude (1998)</strong>
+            University of Michigan Law School &bull; Order of the Coif &bull; Articles Editor, <em>Michigan Law Review</em>
+          </div>
+          <div class="deg-entry">
+            <strong>B.A., Political Science &amp; Legal Studies, Summa Cum Laude (1995)</strong>
+            Northwestern University &bull; Phi Beta Kappa &bull; Departmental Honors in Constitutional History
+          </div>
+        </div>
+
+        <div class="sub-box">
+          <h3>Honors, Grants &amp; Societies</h3>
+          <ul class="honor-list">
+            <li><strong>John Simon Guggenheim Memorial Foundation Fellow</strong> in Constitutional Studies (2022&ndash;2023)</li>
+            <li><strong>National Science Foundation (NSF) Principal Investigator</strong> &mdash; Law &amp; Social Sciences Grant ($1.85M, Award #SES-1948210, 2020&ndash;2024)</li>
+            <li><strong>Elected Member, American Law Institute (ALI)</strong> (2016&ndash;Present)</li>
+            <li><strong>Massey Teaching Excellence Award</strong> &mdash; University of Texas School of Law (2013)</li>
+            <li><strong>Order of the Coif</strong> (1998) &amp; <strong>Harlan Fiske Stone Scholar</strong> (1999)</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Unit V: Technical & Legal Methods -->
+    <section id="methodology" class="unit">
+      <div class="unit-num">Section V &bull; Quantitative &amp; Doctrinal Instruments</div>
+      <h2 class="unit-title">Empirical Methods &amp; Legal Data Infrastructure</h2>
+
+      <div class="dual-ledger">
+        <div class="sub-box">
+          <h3>Econometrics &amp; Statistical Computing</h3>
+          <p class="pos-desc">
+            Causal Inference (Difference-in-Differences, Regression Discontinuity Design, Instrumental Variables), Panel Econometrics, Event-History / Survival Analysis, Bayesian Hierarchical Modeling, Legal NLP &amp; Inter-Coder Reliability.<br /><br />
+            <strong>Software:</strong> R (<code>tidyverse</code>, <code>quanteda</code>, <code>lme4</code>, <code>fixest</code>), Python (<code>spaCy</code>, <code>scikit-learn</code>, <code>statsmodels</code>, <code>pandas</code>, <code>NLTK</code>), Stata, PostgreSQL, LaTeX, Git / GitHub.
+          </p>
+        </div>
+
+        <div class="sub-box">
+          <h3>Legal Corpora &amp; Doctrinal Scope</h3>
+          <p class="pos-desc">
+            Federal Register API, CourtListener Open Legal Data Pipelines, PACER &amp; RECAP Bulk Data APIs, Westlaw Precision, Lexis+ AI, Bloomberg Law, HeinOnline.<br /><br />
+            <strong>Doctrinal Focus:</strong> U.S. Constitutional Law, Administrative Procedure Act (APA), Judicial Deference (<em>Chevron</em> / <em>Loper Bright</em>), Federal Appellate Procedure, Algorithmic Accountability Law.
+          </p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="imprint">
+    <span>&copy; <span id="yr"></span> Travis Hogner, J.D., Ph.D. &bull; Chicago, IL</span>
+    <span><a id="gh-footer-link" href="https://github.com/travishogner" target="_blank" rel="noopener">GitHub Replication Archive</a> &bull; <a href="mailto:travis@travishogner.org">travis@travishogner.org</a></span>
+  </footer>
+
+  <script>
+    // Adjust if you register a different GitHub handle or custom email
+    const GITHUB_HANDLE = "travishogner";
+
+    document.getElementById("yr").textContent = new Date().getFullYear();
+    ["gh-header-link", "gh-footer-link"].forEach((id) => {
+      const el = document.getElementById(id);
+      if (el) el.href = `https://github.com/${GITHUB_HANDLE}`;
+    });
+    document.querySelectorAll("[data-repo]").forEach((link) => {
+      const repo = link.getAttribute("data-repo");
+      link.href = `https://github.com/${GITHUB_HANDLE}/${repo}`;
+      link.innerHTML = `github.com/${GITHUB_HANDLE}/${repo} &nearr;`;
+    });
+
+    function filterPubs(category, btn) {
+      document.querySelectorAll(".filter-btn").forEach((b) => b.classList.remove("active"));
+      btn.classList.add("active");
+      document.querySelectorAll("#bib-container .bib-item").forEach((item) => {
+        item.style.display = (category === "all" || item.dataset.cat === category) ? "block" : "none";
+      });
+    }
+  </script>
+</body>
+</html>
